@@ -1,0 +1,24 @@
+{
+  "AddPetData": [
+    {
+      "GeneralId": "106",
+      "CategoryId": "155",
+      "TagsId": "200"
+    }
+  ],
+  "CreateUser": [
+    {
+      "UserId": "665",
+      "UserName": "Youssef_E2E",
+      "UserPassword": "999"
+    }
+    ],
+  "PlaceOrderPetData":
+  [
+    {
+      "OrderId": "505",
+      "PetId": "106",
+      "Quantity": "3"
+    }
+  ]
+}

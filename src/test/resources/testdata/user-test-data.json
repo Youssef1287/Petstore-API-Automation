@@ -1,0 +1,34 @@
+{
+  "ValidUserData": [
+    {
+      "UserId": "20",
+      "UserName": "Youssef",
+      "UserPassword": "1555"
+    }
+  ],
+  "CreateUserData": [
+    {
+      "UserId": "90",
+      "UserName": "zyad",
+      "UserPassword": "8888"
+    }
+  ],
+  "DeleteUserData": [
+    {
+      "UserId": "778",
+      "UserName": "Mazen",
+      "UserPassword": "24"
+    }
+  ],
+  "EditUserData": [
+    {
+      "UserId": "44",
+      "UserName": "ewis",
+      "UserPassword": "78788",
+      "NewUserId": "80",
+      "NewUserName": "hmada",
+      "NewUserPassword": "444",
+      "NewUserStatus": "1"
+    }
+  ]
+}

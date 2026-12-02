@@ -1,0 +1,16 @@
+{
+  "AddPetData": [
+    {
+      "GeneralId": "200",
+      "CategoryId": "55",
+      "TagsId": "44"
+    }
+  ],
+  "UpdatePetData": [
+    {
+      "GeneralId": "25",
+      "CategoryId": "15",
+      "TagsId": "20"
+    }
+  ]
+}

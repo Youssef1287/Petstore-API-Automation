@@ -1,0 +1,28 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Regression Test Suite For All Tests" verbose="1">
+
+<test name="All Tests">
+    <classes>
+        <class name="petstore.tests.user.LoginUserTest"/>
+<class name="petstore.tests.e2e.PetstoreE2ETest"/>
+<class name="petstore.tests.pet.AddNewPetTest"/>
+<class name="petstore.tests.pet.DeletePetTest"/>
+<class name="petstore.tests.pet.GetPetByIdAfterDeleteTest"/>
+<class name="petstore.tests.pet.GetPetByIdTest"/>
+<class name="petstore.tests.pet.GetPetByStatusTest"/>
+<class name="petstore.tests.pet.UpdatePetTest"/>
+<class name="petstore.tests.pet.UpdatePetUsingFormTest"/>
+<class name="petstore.tests.store.DeleteOrderTest"/>
+<class name="petstore.tests.store.GetInventoryTest"/>
+<class name="petstore.tests.store.GetOrderByIdTest"/>
+<class name="petstore.tests.store.PlaceOrderForPetTest"/>
+<class name="petstore.tests.user.CreateUsersWithListTest"/>
+<class name="petstore.tests.user.CreateUserTest"/>
+<class name="petstore.tests.user.DeleteUserTest"/>
+<class name="petstore.tests.user.EditUserInfoTest"/>
+<class name="petstore.tests.user.GetUserByUsernameTest"/>
+<class name="petstore.tests.user.LogoutUserTest"/>
+</classes>
+</test>
+</suite>
